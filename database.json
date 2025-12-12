@@ -1,0 +1,20 @@
+{
+    "laptop": {
+        "devices": {
+            "laptop": {
+                "public_key": "PUBLIC_KEY_4059002d55e37642ad22411588aaf875",
+                "hash": "SHA256_HASH_1533efc15344711d",
+                "registered_at": "2025-12-07 04:18:20.304477"
+            }
+        }
+    },
+    "alia": {
+        "devices": {
+            "laptop": {
+                "public_key": "PUBLIC_KEY_4ee1c10b5d46803afdca4848fd73e51c",
+                "hash": "SHA256_HASH_b5f7cb406ca6379f",
+                "registered_at": "2025-12-07 04:23:55.241133"
+            }
+        }
+    }
+}
